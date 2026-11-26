@@ -1,0 +1,25 @@
+﻿phrase_id,nominal_snr_db,filter,state,snr_db,delta_snr_db,peak,rms,clipping,comment
+sp05,0,"Butterworth HP, порядок 4, fc=400 Гц, sosfiltfilt",до,-0.68,,0.3749,0.06376,False,
+sp05,0,"Butterworth HP, порядок 4, fc=400 Гц, sosfiltfilt",после,-0.54,0.14,0.3568,0.0569,False,практически без изменений
+sp05,5,"Butterworth HP, порядок 4, fc=400 Гц, sosfiltfilt",до,4.32,,0.405,0.05143,False,
+sp05,5,"Butterworth HP, порядок 4, fc=400 Гц, sosfiltfilt",после,3.41,-0.91,0.3908,0.04476,False,фильтр ухудшил SNR
+sp05,10,"Butterworth HP, порядок 4, fc=400 Гц, sosfiltfilt",до,9.32,,0.3761,0.04598,False,
+sp05,10,"Butterworth HP, порядок 4, fc=400 Гц, sosfiltfilt",после,6.22,-3.1,0.3583,0.0397,False,фильтр ухудшил SNR
+sp05,15,"Butterworth HP, порядок 4, fc=400 Гц, sosfiltfilt",до,14.32,,0.3948,0.0444,False,
+sp05,15,"Butterworth HP, порядок 4, fc=400 Гц, sosfiltfilt",после,7.68,-6.64,0.3773,0.03816,False,фильтр ухудшил SNR
+sp15,0,"Butterworth HP, порядок 4, fc=400 Гц, sosfiltfilt",до,-0.31,,0.3651,0.06428,False,
+sp15,0,"Butterworth HP, порядок 4, fc=400 Гц, sosfiltfilt",после,-0.05,0.26,0.3753,0.05864,False,небольшое улучшение
+sp15,5,"Butterworth HP, порядок 4, fc=400 Гц, sosfiltfilt",до,4.69,,0.3251,0.05187,False,
+sp15,5,"Butterworth HP, порядок 4, fc=400 Гц, sosfiltfilt",после,4.39,-0.3,0.2995,0.04658,False,фильтр ухудшил SNR
+sp15,10,"Butterworth HP, порядок 4, fc=400 Гц, sosfiltfilt",до,9.69,,0.2936,0.04732,False,
+sp15,10,"Butterworth HP, порядок 4, fc=400 Гц, sosfiltfilt",после,7.92,-1.77,0.3015,0.04212,False,фильтр ухудшил SNR
+sp15,15,"Butterworth HP, порядок 4, fc=400 Гц, sosfiltfilt",до,14.69,,0.2894,0.04547,False,
+sp15,15,"Butterworth HP, порядок 4, fc=400 Гц, sosfiltfilt",после,9.94,-4.74,0.2934,0.0404,False,фильтр ухудшил SNR
+sp25,0,"Butterworth HP, порядок 4, fc=400 Гц, sosfiltfilt",до,-0.33,,0.4091,0.0606,False,
+sp25,0,"Butterworth HP, порядок 4, fc=400 Гц, sosfiltfilt",после,-0.22,0.11,0.3212,0.05192,False,практически без изменений
+sp25,5,"Butterworth HP, порядок 4, fc=400 Гц, sosfiltfilt",до,4.67,,0.4133,0.04852,False,
+sp25,5,"Butterworth HP, порядок 4, fc=400 Гц, sosfiltfilt",после,3.52,-1.15,0.3326,0.04009,False,фильтр ухудшил SNR
+sp25,10,"Butterworth HP, порядок 4, fc=400 Гц, sosfiltfilt",до,9.67,,0.3967,0.04397,False,
+sp25,10,"Butterworth HP, порядок 4, fc=400 Гц, sosfiltfilt",после,6.01,-3.66,0.3306,0.03552,False,фильтр ухудшил SNR
+sp25,15,"Butterworth HP, порядок 4, fc=400 Гц, sosfiltfilt",до,14.67,,0.3926,0.04249,False,
+sp25,15,"Butterworth HP, порядок 4, fc=400 Гц, sosfiltfilt",после,7.22,-7.45,0.3133,0.034,False,фильтр ухудшил SNR
